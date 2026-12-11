@@ -244,3 +244,88 @@ footer a:focus-visible {
 #question-results .quiz-incorrect {
     color: #c43232;
 }
+
+/* Tablet screens: reduce spacing and let menu links share rows. */
+@media screen and (max-width: 768px) {
+    header {
+        padding: 24px 16px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    #main-content {
+        margin: 20px auto;
+        padding: 0 16px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    nav {
+        gap: 6px;
+    }
+
+    nav a {
+        text-align: center;
+        flex: 1 1 180px;
+    }
+}
+
+/* Phone screens: stack navigation and simplify spacing. */
+@media screen and (max-width: 480px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    #main-content {
+        padding: 0 12px;
+    }
+
+    section {
+        padding: 12px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    nav a {
+        flex: none;
+        padding: 12px;
+    }
+
+    /* Keep long text and table content within the screen. */
+    main {
+        overflow-wrap: anywhere;
+    }
+
+    table {
+        table-layout: fixed;
+    }
+
+    th,
+    td {
+        padding: 8px;
+        overflow-wrap: anywhere;
+    }
+
+    /* Give quiz choices and buttons more space for touch. */
+    #dns-quiz label {
+        padding: 8px 0;
+    }
+
+    #dns-quiz fieldset,
+    #dns-quiz > p {
+        padding: 12px;
+    }
+
+    #dns-quiz button,
+    #retake-quiz {
+        width: 100%;
+        min-height: 44px;
+    }
+}
